@@ -1,0 +1,85 @@
+/* PAGE */
+.profile-container {
+  min-height: 100vh;
+  padding: 20px;
+  background: #f1f5f9;
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* DARK MODE */
+.profile-container.dark {
+  background: #0f172a;
+  color: white;
+}
+
+/* TOP */
+.profile-top {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+/* GRID */
+.profile-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+/* CARD */
+.card {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  transition: 0.3s;
+}
+
+.profile-container.dark .card {
+  background: #1e293b;
+}
+
+/* USER */
+.user-card {
+  text-align: center;
+}
+
+/* AVATAR */
+.avatar {
+  width: 70px;
+  height: 70px;
+  background: #6366f1;
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: auto;
+  font-size: 28px;
+}
+
+/* STATS */
+.stat-box {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 10px;
+}
+
+/* RECENT */
+.recent-item {
+  margin-top: 10px;
+}
+
+/* BUTTONS */
+button {
+  margin-top: 10px;
+  padding: 10px;
+  border: none;
+  background: #6366f1;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.logout {
+  background: red;
+}

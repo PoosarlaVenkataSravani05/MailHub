@@ -1,0 +1,87 @@
+.split-container {
+  display: flex;
+  height: 100vh;
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* LEFT SIDE */
+.compose-left {
+  width: 50%;
+  padding: 30px;
+  background: #f8fafc;
+  display: flex;
+  flex-direction: column;
+}
+
+.compose-left h2 {
+  margin-bottom: 15px;
+}
+
+.compose-left input,
+.compose-left textarea {
+  margin-bottom: 10px;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+.compose-left textarea {
+  height: 150px;
+}
+
+.compose-left button {
+  margin-top: 10px;
+  padding: 10px;
+  background: #6366f1;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+/* FILE */
+.file-section {
+  margin-top: 10px;
+}
+
+.file-preview {
+  display: flex;
+  justify-content: space-between;
+  background: #e2e8f0;
+  padding: 6px;
+  border-radius: 6px;
+  margin-top: 5px;
+}
+
+/* RIGHT SIDE */
+.preview-right {
+  width: 50%;
+  background: #e2e8f0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* PREVIEW BOX */
+.preview-box {
+  width: 80%;
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+}
+
+.preview-from,
+.preview-to {
+  font-size: 14px;
+  color: gray;
+}
+
+.preview-message {
+  margin-top: 10px;
+}
+
+.preview-attachment {
+  margin-top: 10px;
+  font-size: 14px;
+  color: #6366f1;
+}

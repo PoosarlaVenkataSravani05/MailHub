@@ -1,0 +1,112 @@
+/* LAYOUT */
+.gmail-container {
+  display: flex;
+  height: 100vh;
+  font-family: Arial;
+}
+
+/* SIDEBAR */
+.gmail-sidebar {
+  width: 220px;
+  background: #202124;
+  color: white;
+  padding: 20px;
+}
+
+.compose-btn {
+  width: 100%;
+  padding: 10px;
+  background: #c2e7ff;
+  border: none;
+  border-radius: 20px;
+  margin-bottom: 20px;
+  cursor: pointer;
+}
+
+.gmail-sidebar p {
+  padding: 10px;
+  cursor: pointer;
+}
+
+.gmail-sidebar p:hover {
+  background: #303134;
+}
+
+/* MAIN */
+.gmail-main {
+  flex: 1;
+  background: #f6f8fc;
+}
+
+/* TOP BAR */
+.gmail-top {
+  padding: 10px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.gmail-top input {
+  width: 60%;
+  padding: 10px;
+  border-radius: 20px;
+  border: none;
+}
+
+/* USER */
+.user-box {
+  background: #ddd;
+  padding: 8px;
+  border-radius: 50%;
+}
+
+/* LIST */
+.gmail-list {
+  margin-top: 10px;
+}
+
+/* ROW */
+.gmail-row {
+  display: flex;
+  align-items: center;
+  padding: 10px;
+  border-bottom: 1px solid #ddd;
+  cursor: pointer;
+}
+
+.gmail-row:hover {
+  background: #e8f0fe;
+}
+
+/* STAR */
+.star {
+  width: 40px;
+}
+
+/* FROM */
+.from {
+  width: 200px;
+  font-weight: bold;
+}
+
+/* SUBJECT */
+.subject {
+  flex: 1;
+}
+
+/* DELETE */
+.delete {
+  margin-left: auto;
+  cursor: pointer;
+}
+
+/* MAIL VIEW */
+.mail-view {
+  position: fixed;
+  right: 0;
+  top: 0;
+  width: 40%;
+  height: 100%;
+  background: white;
+  padding: 20px;
+  box-shadow: -5px 0 10px rgba(0,0,0,0.2);
+}
